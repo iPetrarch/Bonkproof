@@ -165,3 +165,7 @@ Der manuelle GitHub-Workflow nutzt expliziten OpenSSH-SFTP-Batchmodus mit weiter
 Die drei Release-Dateilisten, Modulabhängigkeiten und Cache-Prüfsummen wurden geprüft. 181 Einzeltests in 27 Dateien, der zentrale Manifesttest und der lokale OpenSSH-Subsystemtest waren erfolgreich. Der lokale Subsystemtest öffnet keine SSH-Verbindung. Der Windows-Dry-Run und das tatsächliche Hosting bleiben Abnahmeschritte vor einer getrennten Produktionsfreigabe.
 
 VPS-Foundation wurde lesend geprüft. Die Bonkproof-Produktivfreigabe steht auf `false`. Der aktuelle Direct-Static-Workflow ist auf HeadingEast ausgerichtet. Ein separat überprüfter Bonkproof-Pfad benötigt vorhandene oder vorab vorbereitete Zielverzeichnisse und eine garantierte Veröffentlichung des Workers zuletzt. Details und manuelle Freigabeschritte stehen in [Deployment](deployment.md). Die Härtung liegt lokal vor.
+
+## 2026-12-05 — CI-Status
+
+Ein neuer Lauf ersetzt einen überholten Prüflauf desselben Pull Requests. Die bestehenden Prüfungen bleiben vollständig erhalten. Push- und manuelle Läufe können weiterhin unabhängig abschließen.
